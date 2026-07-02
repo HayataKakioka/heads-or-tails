@@ -3,12 +3,18 @@
 #include <time.h>
 
 int main() {
+    
+    char name[50];
+    printf("Who are you?\n> ");
+    scanf("%49s", name);
+    printf("Hello, %s!\n", name);
+    
     int heads = 0, tails = 0;
-    srand(time(NULL)); // 乱数の初期化
+    srand(time(NULL));
 
     printf("Tossing a coin...\n");
     for (int i = 1; i <= 3; i++) {
-        int toss = rand() % 2; // 0か1をランダムに生成
+        int toss = rand() % 2;
         if (toss == 0) {
             printf("Round %d: Heads\n", i);
             heads++;
