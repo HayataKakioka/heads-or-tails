@@ -3,11 +3,6 @@
 #include <time.h>
 
 int main() {
-    char name[50];
-    printf("Who are you?\n> ");
-    scanf("%49s", name);
-    printf("Hello, %s!\n", name);
-
     int heads = 0, tails = 0;
     srand(time(NULL));
 
@@ -23,13 +18,6 @@ int main() {
         }
     }
     printf("Heads: %d, Tails: %d\n", heads, tails);
-    
-    // You を %s に変え、後ろに name を追加
-    if (heads > tails) {
-        printf("%s won!\n", name);
-    } else {
-        printf("%s lost!\n", name);
-    }
     
     return 0;
 }
